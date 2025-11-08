@@ -16,21 +16,21 @@ export default function Contact() {
     {
       icon: MapPin,
       title: 'العنوان',
-      details: 'القاهرة، مصر',
+      details: 'القاهرة، مصر - نخدم جميع المحافظات',
       color: 'bg-blue-500'
     },
     {
       icon: Phone,
       title: 'الهاتف',
-      details: '+20 123 456 7890',
-      link: 'tel:+201234567890',
+      details: '+20 101 234 5678',
+      link: 'tel:+201012345678',
       color: 'bg-green-500'
     },
     {
       icon: Mail,
       title: 'البريد الإلكتروني',
-      details: 'info@handyhub.com',
-      link: 'mailto:info@handyhub.com',
+      details: 'contact@handyhub.online',
+      link: 'mailto:contact@handyhub.online',
       color: 'bg-red-500'
     },
     {
@@ -51,7 +51,7 @@ export default function Contact() {
 الرسالة: ${formData.message}
     `.trim();
 
-    const phoneNumber = '201234567890';
+    const phoneNumber = '201012345678'; // رقم الواتساب - غيّره برقمك الحقيقي
     window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
   };
 
@@ -239,11 +239,11 @@ export default function Contact() {
                   نحن متاحون على مدار الساعة للحالات الطارئة
                 </p>
                 <a
-                  href="tel:+201234567890"
+                  href="tel:+201012345678"
                   className="inline-flex items-center gap-2 bg-white hover:bg-blue-50 text-primary px-6 py-3 rounded-full font-bold transition-all duration-200 shadow-lg"
                 >
                   <Phone className="h-5 w-5" />
-                  <span dir="ltr">+20 123 456 7890</span>
+                  <span dir="ltr">+20 101 234 5678</span>
                 </a>
               </div>
 

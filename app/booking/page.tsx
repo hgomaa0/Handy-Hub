@@ -73,7 +73,7 @@ export default function Booking() {
 📝 التفاصيل: ${formData.details}
     `.trim();
 
-    const phoneNumber = '201234567890';
+    const phoneNumber = '201012345678'; // رقم الواتساب - غيّره برقمك الحقيقي
     window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
   };
 

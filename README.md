@@ -127,9 +127,9 @@ handy-hub/
 
 ## 📞 التواصل
 
-- **الهاتف:** +20 123 456 7890
-- **البريد:** info@handyhub.com
-- **الموقع:** [Handy Hub](https://handy-hub.vercel.app)
+- **الهاتف:** +20 101 234 5678
+- **البريد:** contact@handyhub.online
+- **الموقع:** [Handy Hub](https://handyhub-azure.vercel.app)
 
 ## 📄 الترخيص
 

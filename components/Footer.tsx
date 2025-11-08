@@ -89,18 +89,18 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-sm">
                 <MapPin className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
-                <span className="text-gray-400">القاهرة، مصر</span>
+                <span className="text-gray-400">القاهرة، مصر - جميع المحافظات</span>
               </li>
               <li className="flex items-center gap-3 text-sm">
                 <Phone className="h-5 w-5 text-primary flex-shrink-0" />
-                <a href="tel:+201234567890" className="text-gray-400 hover:text-primary transition-colors" dir="ltr">
-                  +20 123 456 7890
+                <a href="tel:+201012345678" className="text-gray-400 hover:text-primary transition-colors" dir="ltr">
+                  +20 101 234 5678
                 </a>
               </li>
               <li className="flex items-center gap-3 text-sm">
                 <Mail className="h-5 w-5 text-primary flex-shrink-0" />
-                <a href="mailto:info@handyhub.com" className="text-gray-400 hover:text-primary transition-colors" dir="ltr">
-                  info@handyhub.com
+                <a href="mailto:contact@handyhub.online" className="text-gray-400 hover:text-primary transition-colors" dir="ltr">
+                  contact@handyhub.online
                 </a>
               </li>
             </ul>

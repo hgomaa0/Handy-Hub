@@ -4,7 +4,7 @@ import { MessageCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const WhatsAppButton = () => {
-  const phoneNumber = '201234567890'; // رقم الواتساب
+  const phoneNumber = '201012345678'; // رقم الواتساب - غيّره برقمك الحقيقي
   const message = 'مرحباً، أريد الاستفسار عن خدماتكم';
 
   const handleClick = () => {
