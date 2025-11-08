@@ -1,36 +1,136 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🔧 Handy Hub - موقع خدمات الصيانة والتشطيبات
 
-## Getting Started
+موقع ويب احترافي وعصري لتقديم خدمات الصيانة والتشطيبات للمنازل والشركات.
 
-First, run the development server:
+## 🌟 المميزات
+
+- ✨ تصميم عصري وجذاب باستخدام Tailwind CSS
+- 🎨 واجهة مستخدم سلسة مع Framer Motion
+- 📱 تصميم متجاوب بالكامل (Mobile-First)
+- 🌙 دعم الوضع الليلي (Dark Mode)
+- 🔍 محسّن لمحركات البحث (SEO)
+- ⚡ أداء عالي السرعة
+- 🇸🇦 دعم كامل للغة العربية (RTL)
+
+## 🛠️ التقنيات المستخدمة
+
+- **Next.js 16** - إطار عمل React
+- **TypeScript** - لغة البرمجة
+- **Tailwind CSS 4** - تصميم UI
+- **Framer Motion** - الحركات والانيميشن
+- **Lucide Icons** - الأيقونات
+- **React Hook Form** - نماذج الحجز
+- **Zod** - التحقق من البيانات
+
+## 📄 الصفحات
+
+1. **الصفحة الرئيسية (/)** - عرض الخدمات والمميزات
+2. **الخدمات (/services)** - تفاصيل جميع الخدمات المقدمة
+3. **الحجز (/booking)** - نموذج حجز متعدد الخطوات
+4. **من نحن (/about)** - قصة الشركة والفريق
+5. **الأعمال (/portfolio)** - معرض المشاريع السابقة
+6. **الأسعار (/pricing)** - الباقات والأسعار
+7. **تواصل معنا (/contact)** - معلومات التواصل ونموذج الاستفسار
+
+## 🚀 التثبيت والتشغيل
+
+### المتطلبات
+- Node.js 18.17 أو أحدث
+- npm أو yarn
+
+### خطوات التثبيت
 
 ```bash
+# تثبيت المكتبات
+npm install
+
+# تشغيل السيرفر المحلي
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# بناء المشروع للإنتاج
+npm run build
+
+# تشغيل النسخة المبنية
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+افتح [http://localhost:3000](http://localhost:3000) في المتصفح لعرض الموقع.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📝 التخصيص
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### تغيير رقم الواتساب
 
-## Learn More
+قم بتعديل رقم الواتساب في الملفات التالية:
+- `components/WhatsAppButton.tsx`
+- `app/booking/page.tsx`
+- `app/contact/page.tsx`
 
-To learn more about Next.js, take a look at the following resources:
+```typescript
+const phoneNumber = '201234567890'; // غيّر هذا الرقم
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### تخصيص الألوان
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+الألوان معرّفة في `app/globals.css`:
 
-## Deploy on Vercel
+```css
+:root {
+  --primary: #2563eb;      /* الأزرق الأساسي */
+  --secondary: #f97316;    /* البرتقالي */
+  --accent: #10b981;       /* الأخضر */
+}
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🌐 النشر على Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. ارفع المشروع على GitHub
+2. اذهب إلى [Vercel](https://vercel.com)
+3. استورد المشروع من GitHub
+4. اضغط Deploy
+
+أو استخدم Vercel CLI:
+
+```bash
+npm install -g vercel
+vercel
+```
+
+## 📦 البنية
+
+```
+handy-hub/
+├── app/                    # صفحات التطبيق
+│   ├── page.tsx           # الصفحة الرئيسية
+│   ├── services/          # صفحة الخدمات
+│   ├── booking/           # صفحة الحجز
+│   ├── about/             # صفحة من نحن
+│   ├── portfolio/         # صفحة الأعمال
+│   ├── pricing/           # صفحة الأسعار
+│   ├── contact/           # صفحة التواصل
+│   ├── layout.tsx         # Layout الرئيسي
+│   └── globals.css        # ملف CSS العام
+├── components/            # المكونات القابلة لإعادة الاستخدام
+│   ├── Navbar.tsx         # شريط التنقل
+│   ├── Footer.tsx         # التذييل
+│   └── WhatsAppButton.tsx # زر واتساب العائم
+└── public/                # الملفات الثابتة
+```
+
+## 🎯 الخدمات المقدمة
+
+- 🎨 التشطيبات والديكور
+- 🔧 صيانة الأجهزة المنزلية
+- 💧 السباكة
+- ⚡ الكهرباء
+- 💻 صيانة IT عن بعد
+- 🏢 حلول الشركات الصغيرة
+
+## 📞 التواصل
+
+- **الهاتف:** +20 123 456 7890
+- **البريد:** info@handyhub.com
+- **الموقع:** [Handy Hub](https://handy-hub.vercel.app)
+
+## 📄 الترخيص
+
+هذا المشروع مفتوح المصدر ومتاح للاستخدام الحر.
